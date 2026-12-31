@@ -1,0 +1,6 @@
+{
+  "name": "G-Maarts Computer Services",
+  "description": "Compact POS, inventory management, sales reporting, service tracking, and analytics dashboard for G-Maarts Computer Services.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
